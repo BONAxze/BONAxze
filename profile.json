@@ -1,27 +1,27 @@
 {
   "version": 1,
   "login": "BONAxze",
-  "seed": "#000000",
+  "seed": "#E5484D",
   "seedFromAvatar": false,
-  "scheme": "monochrome",
+  "scheme": "vibrant",
   "motion": true,
-  "iconFill": false,
+  "iconFill": true,
   "order": [
     "hero",
-    "socials",
     "about",
     "stack",
     "projects",
     "stats",
     "streak",
     "wave",
+    "socials",
     "buttons"
   ],
   "hidden": [],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "𝕭𝕺𝕹𝕬",
-    "subtitle": "How beautiful Bunny's are :3",
+    "name": "𝓑𝓞𝓝𝓐",
+    "subtitle": "Loneliness doesn't do this",
     "typing": true,
     "avatarShape": "cookie12",
     "chips": [
@@ -51,8 +51,16 @@
         "label": "Into Material Design"
       },
       {
-        "icon": "favorite",
-        "label": "I love Windows"
+        "icon": "pets",
+        "label": "I like Bunnys"
+      },
+      {
+        "icon": "desktop_windows",
+        "label": "Pc - Windows"
+      },
+      {
+        "icon": "adb",
+        "label": "Mobile - Pixel experience"
       }
     ]
   },
@@ -67,41 +75,40 @@
             "label": "TypeScript"
           },
           {
-            "icon": "brand:javascript",
-            "label": "JavaScript"
+            "icon": "brand:typescript",
+            "label": "Javascript"
           },
           {
             "icon": "brand:kotlin",
             "label": "Kotlin"
           },
           {
-            "icon": "brand:gradle",
-            "label": "Gradle"
+            "icon": "brand:react",
+            "label": "React"
           },
           {
             "icon": "brand:python",
             "label": "Python"
           },
           {
-            "icon": "brand:nodedotjs",
-            "label": "NodeJs"
-          }
-        ]
-      },
-      {
-        "title": "Ai",
-        "items": [
-          {
-            "icon": "brand:claudecode",
-            "label": "Claud Code"
+            "icon": "brand:php",
+            "label": "Php"
           },
           {
-            "icon": "brand:deepseek",
-            "label": "DeepSeek"
+            "icon": "brand:ruby",
+            "label": "Ruby"
           },
           {
-            "icon": "brand:googlegemini",
-            "label": "Gemini"
+            "icon": "brand:cplusplus",
+            "label": "C++"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "brand:go",
+            "label": "Go"
           }
         ]
       },
@@ -109,25 +116,54 @@
         "title": "Tools",
         "items": [
           {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
             "icon": "brand:figma",
             "label": "Figma"
           },
           {
-            "icon": "brand:blender",
-            "label": "Blender"
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          }
+        ]
+      },
+      {
+        "title": "Web",
+        "items": [
+          {
+            "icon": "brand:html5",
+            "label": "Html"
+          },
+          {
+            "icon": "brand:css",
+            "label": "Css"
+          }
+        ]
+      },
+      {
+        "title": "Ai",
+        "items": [
+          {
+            "icon": "brand:deepseek",
+            "label": "Deepseek"
+          },
+          {
+            "icon": "brand:googlegemini",
+            "label": "Gemini"
+          },
+          {
+            "icon": "brand:claudecode",
+            "label": "Cloude Code"
           }
         ]
       }
     ]
   },
   "projects": {
-    "source": "manual",
-    "repos": [
-      "Cursor-Trail-Windows",
-      "BiB-Caty-VScode-Theme",
-      "M3Y_Color-Xed-Editor",
-      "Protection-Js"
-    ],
+    "source": "pinned",
+    "repos": [],
     "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
@@ -150,13 +186,27 @@
     "days": "days"
   },
   "socials": {
-    "items": [],
-    "variant": "chip",
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/bonaxx264"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/users/1275873696854052885"
+      },
+      {
+        "icon": "brand:youtube",
+        "url": "https://www.youtube.com/@bonaxx264"
+      }
+    ],
+    "variant": "icon",
     "fill": "tonal",
-    "card": true
+    "card": false,
+    "shape": "cookie"
   },
   "buttons": {
     "items": [],
-    "card": true
+    "card": false
   }
 }
